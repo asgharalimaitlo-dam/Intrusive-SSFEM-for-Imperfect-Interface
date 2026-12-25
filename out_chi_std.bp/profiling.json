@@ -1,0 +1,3 @@
+[
+{ "rank": 0, "start": "Fri_Dec_25_21:53:32_2026", "threads": 1, "bytes": 47134595, "mkdir_mus": 300, "aggregation_mus": 0, "meta_sort_merge_mus": 10004, "minmax_mus": 11691, "memcpy_mus": 3648, "buffering_mus": 32026, "transport_0": { "type": "File_POSIX", "close_mus": 1, "write_mus": 93486, "open_mus": 297}, "transport_1": { "type": "File_POSIX", "close_mus": 0, "write_mus": 16636, "open_mus": 6122} }
+]

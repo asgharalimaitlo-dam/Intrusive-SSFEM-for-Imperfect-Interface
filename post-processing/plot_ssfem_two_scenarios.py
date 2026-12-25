@@ -10,7 +10,8 @@ import matplotlib.pyplot as plt
 
 # 1. Load the 5-column comparison dataset
 script_dir = os.path.dirname(os.path.abspath(__file__))
-csv_path = os.path.join(script_dir, "sfem_scenarios_A_vs_B.csv")
+repo_root = os.path.dirname(script_dir)
+csv_path = os.path.join(repo_root,"src", "sfem_scenarios_A_vs_B.csv")
 
 data = np.loadtxt(csv_path, delimiter=",", skiprows=1)
 time, d_mean_A, d_std_A, d_mean_B, d_std_B = data.T

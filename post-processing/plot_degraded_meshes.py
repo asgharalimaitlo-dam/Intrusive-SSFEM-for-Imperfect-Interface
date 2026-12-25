@@ -10,7 +10,8 @@ import matplotlib.pyplot as plt
 import matplotlib.tri as mtri
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
-npz_path = os.path.join(script_dir, "mesh_snapshots_data.npz")
+repo_root = os.path.dirname(script_dir)
+npz_path = os.path.join(repo_root, "src", "mesh_snapshots_data.npz")
 
 data    = np.load(npz_path)
 coords  = data["coords"]

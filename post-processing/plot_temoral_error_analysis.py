@@ -10,7 +10,8 @@ import matplotlib.pyplot as plt
 
 # 1. Load temporal convergence data from local CSV
 script_dir = os.path.dirname(os.path.abspath(__file__))
-csv_path = os.path.join(script_dir, "sfem_temporal_error.csv")
+repo_root = os.path.dirname(script_dir)
+csv_path = os.path.join(repo_root,"src", "sfem_temporal_error.csv")
 
 data = np.loadtxt(csv_path, delimiter=",", skiprows=1)
 dt_arr  = data[:, 0]

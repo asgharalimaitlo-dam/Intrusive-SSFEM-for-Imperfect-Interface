@@ -9,7 +9,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
-csv_path = os.path.join(script_dir, "ssfem_vs_mcs_500.csv")
+repo_root = os.path.dirname(script_dir)
+csv_path = os.path.join(repo_root,"src", "ssfem_vs_mcs_500.csv")
 
 data = np.loadtxt(csv_path, delimiter=",", skiprows=1)
 time, ssfem_mean, ssfem_std, mcs_mean, mcs_std = data.T

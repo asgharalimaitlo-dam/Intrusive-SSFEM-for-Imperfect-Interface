@@ -9,7 +9,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
-csv_path = os.path.join(script_dir, "sfem_p_refinement.csv")
+repo_root = os.path.dirname(script_dir)
+csv_path = os.path.join(repo_root,"src", "sfem_p_refinement.csv")
 
 res_mat = np.loadtxt(csv_path, delimiter=",", skiprows=1)
 p_orders, num_modes, err_mean, err_std, err_m3, wall_times = res_mat.T

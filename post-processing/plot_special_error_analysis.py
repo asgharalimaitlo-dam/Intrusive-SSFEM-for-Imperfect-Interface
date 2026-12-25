@@ -5,7 +5,8 @@ import matplotlib.pyplot as plt
 
 # 1. Load spatial convergence data from local CSV
 script_dir = os.path.dirname(os.path.abspath(__file__))
-csv_path = os.path.join(script_dir, "sfem_spatial_error.csv")
+repo_root = os.path.dirname(script_dir)
+csv_path = os.path.join(repo_root, "src", "sfem_spatial_error.csv")
 
 data = np.loadtxt(csv_path, delimiter=",", skiprows=1)
 h_arr   = data[:, 0]
