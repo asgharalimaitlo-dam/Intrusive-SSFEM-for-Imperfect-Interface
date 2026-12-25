@@ -49,8 +49,8 @@ conda activate fenicsx-ssfem
 Clone the repository and execute each solver + post-processing pair from the project root directory:
 
 ```bash
-git clone <your-repository-url>
-cd <your-repository-folder>
+git clone https://github.com
+cd Intrusive-SSFEM-for-Imperfect-Interface
 ```
 
 ### 1. Transient Cyclic Debonding & Signorini Contact
