@@ -49,7 +49,7 @@ conda activate fenicsx-ssfem
 Clone the repository and execute each solver + post-processing pair from the project root directory:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/asgharalimaitlo-dam/Intrusive-SSFEM-for-Imperfect-Interface.git
 cd Intrusive-SSFEM-for-Imperfect-Interface
 ```
 
