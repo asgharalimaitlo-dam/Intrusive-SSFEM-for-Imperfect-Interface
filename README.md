@@ -55,46 +55,46 @@ cd Intrusive-SSFEM-for-Imperfect-Interface
 
 ### 1. Transient Cyclic Debonding & Signorini Contact
 ```bash
-mpirun -n 4 python3 main_ssfem_interface.py
-python3 plot_main_ssfem_interface.py
+mpirun -n 4 python3 src/main_ssfem_interface.py
+python3 post-processing/plot_main_ssfem_interface.py
 ```
 
 ### 2. Full-Field Spatial Degradation & Mesh Distortion
 ```bash
-mpirun -n 4 python3 degraded_meshes.py
-python3 plot_degraded_meshes.py
+mpirun -n 4 python3 src/degraded_meshes.py
+python3 post-processing/plot_degraded_meshes.py
 ```
 
 ### 3. Stochastic Boundary Excitation Sensitivity
 ```bash
-mpirun -n 4 python3 ssfem_two_scenarios.py
-python3 plot_ssfem_two_scenarios.py
+mpirun -n 4 python3 src/ssfem_two_scenarios.py
+python3 post-processing/plot_ssfem_two_scenarios.py
 ```
 
 ### 4. Spatial & Temporal Convergence Studies
 ```bash
 # Spatial h-refinement study
-mpirun -n 4 python3 special_error_analysis.py
-python3 plot_special_error_analysis.py
+mpirun -n 4 python3 src/special_error_analysis.py
+python3 post-processing/plot_special_error_analysis.py
 
 # Temporal dt-refinement study
-mpirun -n 4 python3 temporal_error_analysis.py
-python3 plot_temporal_error_analysis.py
+mpirun -n 4 python3 src/temporal_error_analysis.py
+python3 post-processing/plot_temporal_error_analysis.py
 ```
 
 ### 5. 500-Sample Monte Carlo Benchmark
 * Set `TEST_MODE = True` at line 15 of `ssfem_mcs_validation.py` for a **~15-second** $20$-sample verification run.
 * Set `TEST_MODE = False` for the full **$500$-sample $\times$ $400$-step** manuscript benchmark (~50 minutes):
 ```bash
-mpirun -n 4 python3 ssfem_mcs_validation.py
-python3 plot_ssfem_mcs.py
+mpirun -n 4 python3 src/ssfem_mcs_validation.py
+python3 post-processing/plot_ssfem_mcs.py
 ```
 
 ### 6. Stochastic $p$-Refinement Study
 Evaluates orthonormalized Hermite expansions for $p \in \{1, 2, 3, 4\}$ against a $25$-point Gauss–Hermite quadrature reference (~35 seconds):
 ```bash
-python3 p_refinement.py
-python3 plot_p_refinement.py
+python3 src/p_refinement.py
+python3 post-processing/plot_p_refinement.py
 ```
 
 ---
